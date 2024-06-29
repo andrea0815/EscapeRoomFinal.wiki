@@ -1,1 +1,1 @@
-This is just a placeholder. Please change!!
+This is just a placeholder for the footer. Please change!!
