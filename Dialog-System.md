@@ -14,7 +14,7 @@ The dialog system is composed of several key classes:
 
 The dialog follows a branching structure, as illustrated in this flowchart:
 
-[Insert Dialog Flowchart Image Here]
+![Dialog_Flowchart](https://github.com/andrea0815/EscapeRoomFinal/assets/92443529/0cded034-64f3-4014-a7fb-b3c0969759bf)
 
 1. The conversation starts with the King introducing himself and offering information.
 2. Players can choose different responses, leading to various branches of the conversation.
