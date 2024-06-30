@@ -36,7 +36,7 @@ These files contain the layout, object placements, and specific configurations f
 - Introduction of advanced obstacles like lava pools
 - Tests players' mastery of game mechanics and problem-solving skills
 
-![Level3Startpos](https://github.com/andrea0815/EscapeRoomFinal/assets/92443529/f9bd75d6-c07d-48b0-9da5-67d2022ffe2c)
+![Level3Startpos](https://github.com/andrea0815/EscapeRoomFinal/assets/92443529/b151e04c-463e-443d-af32-2424a90208ac)
 
 
 ## Common Elements Across Levels
