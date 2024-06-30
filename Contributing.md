@@ -1,3 +1,5 @@
+# How to contribute to EscapeRoom
+
 We welcome contributions to the EscapeRoom project! Whether you're fixing bugs, improving documentation, or proposing new features, your help is appreciated. Here's how you can contribute:
 
 ## Getting Started
