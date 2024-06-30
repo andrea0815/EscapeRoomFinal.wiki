@@ -1,3 +1,11 @@
+### Quick Links
+
+- [Setup Guide](Setup)
+- [Project Structure](Project-Structure)
+- [Core Components](Core-Components)
+- [Configurations](Configurations-&-Testing)
+- [Testing](Configurations-&-Testing)
+
 ## Configurations
 
 #### `config/dialog.json`
