@@ -9,11 +9,11 @@
 * [Core Components](Core-Components)
 * [Dialog System](Dialog-System)
 * [Level Design](Level-Design)
+* [Challenges and Solutions](Challenges-and-Solutions)
 
 ## Development
-* [Contributing](Contributing)
 * [Coding Conventions](Coding-Conventions)
-* [Challenges and Solutions](Challenges-and-Solutions)
+* [Contributing](Contributing)
 
 ## Resources
 * [GitHub Repository](https://github.com/andrea0815/EscapeRoomFinal)
