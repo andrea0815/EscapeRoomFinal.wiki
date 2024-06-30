@@ -7,7 +7,7 @@ Welcome to the official documentation for the Escape Room minigame project. This
 - [Project Structure](Project-Structure)
 - [Core Components](Core-Components)
 - [Configurations](Configurations-&-Testing)
-- [Testing](Configuration-&-Testing)
+- [Testing](Configurations-&-Testing)
 
 ## About the Game
 [Brief description of the Escape Room game]
