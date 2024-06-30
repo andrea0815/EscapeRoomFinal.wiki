@@ -1,11 +1,3 @@
-### Quick Links
-
-- [Setup Guide](Setup)
-- [Project Structure](Project-Structure)
-- [Method Documentation](Method-Documentation)
-- [Configurations](Configurations-&-Testing)
-- [Testing](Configurations-&-Testing)
-
 The EscapeRoom project follows a modular structure, organized into several key directories and files:
 
 ```
