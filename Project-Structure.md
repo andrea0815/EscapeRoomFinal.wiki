@@ -1,5 +1,3 @@
-Welcome to the official documentation for the Escape Room minigame project. This document provides an overview of the project, its structure, core components, and guides on how to set up and contribute to the project.
-
 ## Project Structure
 
 The project is organized as follows:
