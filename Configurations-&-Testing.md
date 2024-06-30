@@ -8,7 +8,7 @@
 
 ## Configurations
 
-#### `config/dialog.json`
+#### `libs/config/dialog.json`
 
 This file contains dialog-related settings.
 
@@ -30,7 +30,7 @@ This file contains dialog-related settings.
 }
 ```
 
-#### `level00.json`
+#### `libs/levels/level00.json`
 
 ```json
 {
