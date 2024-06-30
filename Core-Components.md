@@ -1,5 +1,3 @@
-# Core Components
-
 The EscapeRoom game is built using several core components, each responsible for specific functionalities. These components are primarily located in the `libs` directory.
 
 ## Dialog System
