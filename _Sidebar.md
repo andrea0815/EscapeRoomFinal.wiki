@@ -1,5 +1,6 @@
 # [EscapeRoom Wiki](Home)
 
+* [Home](Home)
 ## Getting Started
 * [Setup](Setup)
 * [Gameplay](Gameplay)
