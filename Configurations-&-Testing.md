@@ -2,7 +2,7 @@
 
 - [Setup Guide](Setup)
 - [Project Structure](Project-Structure)
-- [Core Components](Method-Documentation)
+- [Method Documentation](Method-Documentation)
 - [Configurations](Configurations-&-Testing)
 - [Testing](Configurations-&-Testing)
 
