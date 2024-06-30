@@ -13,30 +13,30 @@ These files contain the layout, object placements, and specific configurations f
 
 ### Level 1: Introduction
 
+![Level1_Startpos](https://github.com/andrea0815/EscapeRoomFinal/assets/92443529/bfb10713-293e-4ede-9635-ac39a8839e4d)
+
 - Simple layout to familiarize players with game mechanics
 - Clear objective: "Search for the key to unlock the door"
 - Basic obstacles and a straightforward path
 - Introduces core game elements: player character, key, and exit
 
-![Level1_Startpos](https://github.com/andrea0815/EscapeRoomFinal/assets/92443529/bfb10713-293e-4ede-9635-ac39a8839e4d)
-
 
 ### Level 2: Increased Complexity
+
+![Level2Startpos](https://github.com/andrea0815/EscapeRoomFinal/assets/92443529/0643ce92-978f-4986-baf4-4f37e27a7637)
 
 - More intricate layout with additional rooms and pathways
 - Introduction of new elements such as fences and boxes
 - Requires more exploration and problem-solving
 
-![Level2Startpos](https://github.com/andrea0815/EscapeRoomFinal/assets/92443529/0643ce92-978f-4986-baf4-4f37e27a7637)
-
 
 ### Level 3: Advanced Challenge
+
+![Level3Startpos](https://github.com/andrea0815/EscapeRoomFinal/assets/92443529/b151e04c-463e-443d-af32-2424a90208ac)
 
 - Most complex layout featuring one large room with different areas
 - Introduction of advanced obstacles like lava pools
 - Tests players' mastery of game mechanics and problem-solving skills
-
-![Level3Startpos](https://github.com/andrea0815/EscapeRoomFinal/assets/92443529/b151e04c-463e-443d-af32-2424a90208ac)
 
 
 ## Common Elements Across Levels
