@@ -10,7 +10,7 @@
 * [Core Components](Core-Components)
 * [Dialog System](Dialog-System)
 * [Level Design](Level-Design)
-* [Challenges and Solutions](Challenges-and-Solutions)
+* [Challenges & Solutions](Challenges-&-Solutions)
 
 ## Development
 * [Coding Conventions](Coding-Conventions)
